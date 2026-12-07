@@ -14,20 +14,20 @@
     "PyYAML": "6.0.3",
     "click": "8.5.0"
   },
-  "period": "2026-W48",
-  "period_start": "2026-11-23",
-  "period_end": "2026-11-29",
+  "period": "2026-W49",
+  "period_start": "2026-11-30",
+  "period_end": "2026-12-06",
   "window": [
-    "2026-W41",
     "2026-W42",
     "2026-W43",
     "2026-W44",
     "2026-W45",
     "2026-W46",
     "2026-W47",
-    "2026-W48"
+    "2026-W48",
+    "2026-W49"
   ],
-  "generated_at": "2026-11-30T18:25:02Z",
+  "generated_at": "2026-12-07T18:30:17Z",
   "timestamp_source": "clock",
   "config": {
     "path": "report.yaml",
@@ -36,15 +36,6 @@
   "strict": false,
   "notify": "dry-run",
   "inputs": [
-    {
-      "file": "CL-01_2026-W41.xlsx",
-      "bytes": 6879,
-      "sha256": "feba836426cc0462b8d05f1cb05611f37aa24a58fc07e8f3e7a8043d110cf411",
-      "branch": "CL-01",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T08:07",
-      "status": "used"
-    },
     {
       "file": "CL-01_2026-W42.xlsx",
       "bytes": 6867,
@@ -109,12 +100,12 @@
       "status": "used"
     },
     {
-      "file": "CL-02_2026-W41.xlsx",
-      "bytes": 6855,
-      "sha256": "bf0125ec1dd525b06130f56c4ad4943e5b3748311b784f31ec2e36ce0ebebf34",
-      "branch": "CL-02",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T08:14",
+      "file": "CL-01_2026-W49.xlsx",
+      "bytes": 6865,
+      "sha256": "34a1b020a2505ac9e8519438aa9d0c1d295ba5d8d60fae121391f1a457dfe542",
+      "branch": "CL-01",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T08:07",
       "status": "used"
     },
     {
@@ -181,12 +172,12 @@
       "status": "used"
     },
     {
-      "file": "CL-03_2026-W41.xlsx",
-      "bytes": 6864,
-      "sha256": "1d70a1e2b60c2f58517cafd98e1c4b3148c4ff3ab0fac977e713b3c4428863ac",
-      "branch": "CL-03",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T08:21",
+      "file": "CL-02_2026-W49.xlsx",
+      "bytes": 6867,
+      "sha256": "8d0adcd78e4b7bc1e8f4979224104303306210d1ec7bacff940246868807b29f",
+      "branch": "CL-02",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T08:14",
       "status": "used"
     },
     {
@@ -245,20 +236,20 @@
     },
     {
       "file": "CL-03_2026-W48.xlsx",
-      "bytes": 6870,
-      "sha256": "5c0c31c4344cf90a25f12bcc1820be5a45dae9c7018d84f9723f1a19b67aedf8",
+      "bytes": 6864,
+      "sha256": "5ff6dbbd5b54994ab1e9e074bbbdb134db5e660456e64efe7fa33158c280e6d0",
       "branch": "CL-03",
       "week": "2026-W48",
       "submitted_at": "2026-11-30T08:21",
       "status": "used"
     },
     {
-      "file": "CL-04_2026-W41.xlsx",
-      "bytes": 6856,
-      "sha256": "faf6098a4c1e1d2e8906bf1cdc64ffa1a209977d4cc654544d3ad908b6556737",
-      "branch": "CL-04",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T08:28",
+      "file": "CL-03_2026-W49.xlsx",
+      "bytes": 6864,
+      "sha256": "64cbc87bdb822adb04b6fe126116c26ebf8cd5cb2f17b260e8d0bea31aaaa9a0",
+      "branch": "CL-03",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T08:21",
       "status": "used"
     },
     {
@@ -325,12 +316,12 @@
       "status": "used"
     },
     {
-      "file": "CL-05_2026-W41.xlsx",
-      "bytes": 6857,
-      "sha256": "882176acd416238e8915de83c4d9b026266b467e4dcada14056018ade6aceddd",
-      "branch": "CL-05",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T08:35",
+      "file": "CL-04_2026-W49.xlsx",
+      "bytes": 6859,
+      "sha256": "dd15c7d409bf94d2d34438f9dc82904d9d7b829c8e1a9769e6435b2e8a80ba65",
+      "branch": "CL-04",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T08:28",
       "status": "used"
     },
     {
@@ -389,20 +380,20 @@
     },
     {
       "file": "CL-05_2026-W48.xlsx",
-      "bytes": 6905,
-      "sha256": "c91520d1b2707b1cb716bb110581354fe7a3b89459cd1e0f90621aeeaa9f8eab",
+      "bytes": 6862,
+      "sha256": "63621ff7433f38eb55fc7e254d7132ded474c6ed42849c4e557094a7890f6ae2",
       "branch": "CL-05",
       "week": "2026-W48",
       "submitted_at": "2026-11-30T08:35",
       "status": "used"
     },
     {
-      "file": "CL-06_2026-W41.xlsx",
-      "bytes": 6854,
-      "sha256": "fc384b3d620eabeaf1696ce6128dad99dd50c099f38fe9f6ed902f0d4983656c",
-      "branch": "CL-06",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T08:42",
+      "file": "CL-05_2026-W49.xlsx",
+      "bytes": 6903,
+      "sha256": "72804d1fa6a1992df236564abf660dcd6482f0dd9a788a799320494c9a60e231",
+      "branch": "CL-05",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T08:35",
       "status": "used"
     },
     {
@@ -469,12 +460,12 @@
       "status": "used"
     },
     {
-      "file": "CL-07_2026-W41.xlsx",
-      "bytes": 6866,
-      "sha256": "fe3fa946e5b9f4e48491310b6f7ad08769d0bcf519ec7cc6ad21b9746c8b671a",
-      "branch": "CL-07",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T08:49",
+      "file": "CL-06_2026-W49.xlsx",
+      "bytes": 6859,
+      "sha256": "67918bfc2ef36e85c46b2ec36313c27087aea5d8b195f7e5c64322953afb57a0",
+      "branch": "CL-06",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T08:42",
       "status": "used"
     },
     {
@@ -541,12 +532,12 @@
       "status": "used"
     },
     {
-      "file": "CL-08_2026-W41.xlsx",
-      "bytes": 6857,
-      "sha256": "10ccfa1ca351de4040182f8fe4802819a8d0d78bbbfb23db48200ab097813603",
-      "branch": "CL-08",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T08:56",
+      "file": "CL-07_2026-W49.xlsx",
+      "bytes": 6856,
+      "sha256": "ae61cb6648950f8af2063641fe9d9afc98e23a8c64a9fb01e177302d06be488d",
+      "branch": "CL-07",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T08:49",
       "status": "used"
     },
     {
@@ -605,20 +596,20 @@
     },
     {
       "file": "CL-08_2026-W48.xlsx",
-      "bytes": 6845,
-      "sha256": "17f00bb359cdc5bb9cac0a86d6caf84d951d55add7c66343a8ea0c843f13dc02",
+      "bytes": 6857,
+      "sha256": "5a627adc6d8cc7630f98bbe20bf71bb30504542c73fac109652bb6533d2dab3f",
       "branch": "CL-08",
       "week": "2026-W48",
       "submitted_at": "2026-11-30T08:56",
       "status": "used"
     },
     {
-      "file": "CL-09_2026-W41.xlsx",
-      "bytes": 6863,
-      "sha256": "085fd93554e21633d2a0537a5bbec731d2b8e7e32a3484c3f82a5f7878dc694c",
-      "branch": "CL-09",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T09:03",
+      "file": "CL-08_2026-W49.xlsx",
+      "bytes": 6848,
+      "sha256": "0906962899ac415789946d941e5170ce53c952e29660ccec01e5d9776944786e",
+      "branch": "CL-08",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T08:56",
       "status": "used"
     },
     {
@@ -685,12 +676,12 @@
       "status": "used"
     },
     {
-      "file": "CL-10_2026-W41.xlsx",
-      "bytes": 6854,
-      "sha256": "282e477190176736f9c1bc91cf0f633ecb65e99cf56d5c662675cbecd87d965a",
-      "branch": "CL-10",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T09:10",
+      "file": "CL-09_2026-W49.xlsx",
+      "bytes": 6860,
+      "sha256": "1479a1f9881d7a8d98fbf7567555b4af757037a52c4ac64a76c1eef0e2cb4fd9",
+      "branch": "CL-09",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T09:03",
       "status": "used"
     },
     {
@@ -740,47 +731,47 @@
     },
     {
       "file": "CL-10_2026-W47.xlsx",
-      "bytes": 6857,
-      "sha256": "e75997cd4894783465dece00ab1d1fecb86ebfbcdcba02aca6b5c43a8c51cac6",
+      "bytes": 6861,
+      "sha256": "6a7d00e9a7baf2c5813fb1035d320a399cd92bb6cebc450a3fa200b7aaeaddcd",
       "branch": "CL-10",
       "week": "2026-W47",
-      "submitted_at": "2026-11-23T08:40",
-      "status": "replaced"
-    },
-    {
-      "file": "CL-10_2026-W47_resend.xlsx",
-      "bytes": 6859,
-      "sha256": "335f5ae56fd63a76a00d3445bf51286fe6066193bd6bcfd2208a391c570fef0f",
-      "branch": "CL-10",
-      "week": "2026-W47",
-      "submitted_at": "2026-11-23T14:12",
+      "submitted_at": "2026-11-23T09:10",
       "status": "used"
     },
     {
       "file": "CL-10_2026-W48.xlsx",
-      "bytes": 6859,
-      "sha256": "15614a810847f41b4c51c21b667aa055320a57e9a0cb1dbb22d9347ac621712b",
+      "bytes": 6857,
+      "sha256": "4374197c73837f2f297f725731722a92c8f7c108370c86079a48994ce9f19aae",
       "branch": "CL-10",
       "week": "2026-W48",
-      "submitted_at": "2026-11-30T09:10",
-      "status": "used"
+      "submitted_at": "2026-11-30T08:40",
+      "status": "replaced"
     },
     {
-      "file": "CL-11_2026-W38.xlsx",
-      "bytes": 6857,
-      "sha256": "9b8f9a3ff4f5440bc410b0bb2f8ec4559303cb3348d3fac2e219bc3b3ecd0337",
-      "branch": "CL-11",
+      "file": "CL-10_2026-W48_resend.xlsx",
+      "bytes": 6860,
+      "sha256": "e4d825ea40e3ba3b3a0c00f014e34f425c5d7bc76e3d6e6e9c3a53c7197a12f2",
+      "branch": "CL-10",
       "week": "2026-W48",
-      "submitted_at": "2026-11-30T09:17",
+      "submitted_at": "2026-11-30T14:12",
       "status": "used"
     },
     {
-      "file": "CL-11_2026-W41.xlsx",
+      "file": "CL-10_2026-W49.xlsx",
+      "bytes": 6858,
+      "sha256": "493bd221dc735e39b1f13a85875eed78616d0cc358ac95afaf9e7a632d407f21",
+      "branch": "CL-10",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T09:10",
+      "status": "used"
+    },
+    {
+      "file": "CL-11_2026-W39.xlsx",
       "bytes": 6855,
-      "sha256": "2eb60c638c8a7c00ede0aa6e7a7a13d22900dea4a6b68f855b4ddec39d124ba8",
+      "sha256": "8426af157853769b8e94926cd3daa16dd0853a73d534fd26b03067ffdc21ebfa",
       "branch": "CL-11",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T09:17",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T09:17",
       "status": "used"
     },
     {
@@ -838,12 +829,12 @@
       "status": "used"
     },
     {
-      "file": "CL-12_2026-W41.xlsx",
-      "bytes": 6861,
-      "sha256": "c10badd12df0eea8d8d9232e358178975298f386ee765dae9c51e3c97b76e0d6",
-      "branch": "CL-12",
-      "week": "2026-W41",
-      "submitted_at": "2026-10-12T09:24",
+      "file": "CL-11_2026-W48.xlsx",
+      "bytes": 6857,
+      "sha256": "9b8f9a3ff4f5440bc410b0bb2f8ec4559303cb3348d3fac2e219bc3b3ecd0337",
+      "branch": "CL-11",
+      "week": "2026-W48",
+      "submitted_at": "2026-11-30T09:17",
       "status": "used"
     },
     {
@@ -883,12 +874,12 @@
       "status": "used"
     },
     {
-      "file": "CL-12_2026-W47.xlsx",
-      "bytes": 6861,
-      "sha256": "607381e849e67e7fecf3bc4253883056ba6101a1eea4ab142278075b92fbd4ce",
+      "file": "CL-12_2026-W46.xlsx",
+      "bytes": 6853,
+      "sha256": "af7757565faed0121007673a86852e3ff8de0f78c0f38dee646913ced2473f75",
       "branch": "CL-12",
-      "week": "2026-W47",
-      "submitted_at": "2026-11-23T09:24",
+      "week": "2026-W46",
+      "submitted_at": "2026-11-16T09:24",
       "status": "used"
     },
     {
@@ -899,14 +890,18 @@
       "week": "2026-W48",
       "submitted_at": "2026-11-30T09:24",
       "status": "used"
+    },
+    {
+      "file": "CL-12_2026-W49.xlsx",
+      "bytes": 6858,
+      "sha256": "ffbb2bdd8b8fabbbeeedea9a2ab31d9eb4f2f4c39de301134a735a2d64bbd4ac",
+      "branch": "CL-12",
+      "week": "2026-W49",
+      "submitted_at": "2026-12-07T09:24",
+      "status": "used"
     }
   ],
   "branches_reporting": [
-    {
-      "week": "2026-W41",
-      "reporting": 12,
-      "expected": 12
-    },
     {
       "week": "2026-W42",
       "reporting": 12,
@@ -929,16 +924,21 @@
     },
     {
       "week": "2026-W46",
-      "reporting": 11,
-      "expected": 12
-    },
-    {
-      "week": "2026-W47",
       "reporting": 12,
       "expected": 12
     },
     {
+      "week": "2026-W47",
+      "reporting": 11,
+      "expected": 12
+    },
+    {
       "week": "2026-W48",
+      "reporting": 12,
+      "expected": 12
+    },
+    {
+      "week": "2026-W49",
       "reporting": 12,
       "expected": 12
     }
@@ -947,101 +947,101 @@
     {
       "severity": "warning",
       "code": "SHEET_RENAMED",
-      "file": "CL-03_2026-W48.xlsx",
-      "message": "sheet 'Sales wk48' used for Sales (alias 'Sales*')"
+      "file": "CL-03_2026-W49.xlsx",
+      "message": "sheet 'Sales wk49' used for Sales (alias 'Sales*')"
     },
     {
       "severity": "warning",
       "code": "EXTRA_COLUMN",
-      "file": "CL-05_2026-W48.xlsx",
+      "file": "CL-05_2026-W49.xlsx",
       "message": "column 'Notes' on sheet Sales ignored"
     },
     {
       "severity": "warning",
       "code": "WEEK_MISSING",
-      "file": "CL-08_2026-W48.xlsx",
-      "message": "ISO week blank on the cover; 2026-W48 taken from the file name"
+      "file": "CL-08_2026-W49.xlsx",
+      "message": "ISO week blank on the cover; 2026-W49 taken from the file name"
     },
     {
       "severity": "warning",
       "code": "DUPLICATE_REPLACED",
-      "file": "CL-10_2026-W47.xlsx",
-      "message": "replaced by CL-10_2026-W47_resend.xlsx (submitted 2026-11-23 14:12, later than 2026-11-23 08:40)"
+      "file": "CL-10_2026-W48.xlsx",
+      "message": "replaced by CL-10_2026-W48_resend.xlsx (submitted 2026-11-30 14:12, later than 2026-11-30 08:40)"
     },
     {
       "severity": "warning",
       "code": "WEEK_NAME_MISMATCH",
-      "file": "CL-11_2026-W38.xlsx",
-      "message": "cover says 2026-W48, file name says 2026-W38; cover used"
+      "file": "CL-11_2026-W39.xlsx",
+      "message": "cover says 2026-W49, file name says 2026-W39; cover used"
     },
     {
       "severity": "warning",
       "code": "MISSING_BRANCH",
       "file": "",
-      "message": "CL-12 Rowanmere: no valid file for 2026-W46; branch left blank"
+      "message": "CL-12 Rowanmere: no valid file for 2026-W47; branch left blank"
     }
   ],
   "kpis": {
     "revenue": {
       "label": "Revenue",
       "format": "eur",
-      "value": 343391.87,
-      "previous": 325091.84,
-      "change": 0.05629187739686105,
+      "value": 354674.18,
+      "previous": 343627.67,
+      "change": 0.03214674184997969,
       "change_type": "relative",
       "better": "higher"
     },
     "transactions": {
       "label": "Transactions",
       "format": "count",
-      "value": 44354.0,
-      "previous": 41614.0,
-      "change": 0.06584322583745855,
+      "value": 45213.0,
+      "previous": 44354.0,
+      "change": 0.01936691166523876,
       "change_type": "relative",
       "better": "higher"
     },
     "avg_basket": {
       "label": "Average basket",
       "format": "eur2",
-      "value": 7.7420721919105375,
-      "previous": 7.812078627385016,
-      "change": -0.008961307075055864,
+      "value": 7.844517727202353,
+      "previous": 7.74738851061911,
+      "change": 0.01253702669617143,
       "change_type": "relative",
       "better": "higher"
     },
     "waste_pct": {
       "label": "Waste %",
       "format": "pct1",
-      "value": 0.05251877395932525,
-      "previous": 0.05268329712612903,
-      "change": -0.016452316680377888,
+      "value": 0.0538091890421795,
+      "previous": 0.0524827351650698,
+      "change": 0.13264538771097026,
       "change_type": "points",
       "better": "lower"
     },
     "labour_pct": {
       "label": "Labour % of revenue",
       "format": "pct1",
-      "value": 0.27385796873991225,
-      "previous": 0.2881364232335084,
-      "change": -1.427845449359616,
+      "value": 0.27001345291049944,
+      "previous": 0.27367004525566874,
+      "change": -0.3656592345169296,
       "change_type": "points",
       "better": "lower"
     },
     "revenue_per_labour_hour": {
       "label": "Revenue per labour hour",
       "format": "eur2",
-      "value": 72.52970113000316,
-      "previous": 68.93380831212893,
-      "change": 0.052164429993367,
+      "value": 73.56096235611324,
+      "previous": 72.57950575562361,
+      "change": 0.013522503222799596,
       "change_type": "relative",
       "better": "higher"
     },
     "labour_hours": {
       "label": "Labour hours",
       "format": "hours",
-      "value": 4734.5,
-      "previous": 4716.0,
-      "change": 0.0039228159457167094,
+      "value": 4821.5,
+      "previous": 4734.5,
+      "change": 0.018375752455380714,
       "change_type": "relative",
       "better": "neutral"
     }
@@ -1051,109 +1051,109 @@
       "rank": 1,
       "code": "CL-01",
       "name": "Alderbrook",
-      "revenue": 44280.75,
-      "change": -0.036308235115915306,
-      "waste_pct": 0.04782710319947156,
-      "labour_pct": 0.2729312398728567
+      "revenue": 46987.2,
+      "change": 0.06112023847834549,
+      "waste_pct": 0.04862941396805939,
+      "labour_pct": 0.2591131201688971
     },
     {
       "rank": 2,
       "code": "CL-02",
       "name": "Brackenford",
-      "revenue": 36614.84,
-      "change": 0.05324164831671889,
-      "waste_pct": 0.04923468189400801,
-      "labour_pct": 0.2644829255023373
+      "revenue": 38957.39,
+      "change": 0.06397815749024174,
+      "waste_pct": 0.051289883639535405,
+      "labour_pct": 0.25954254122260245
     },
     {
       "rank": 3,
-      "code": "CL-09",
-      "name": "Kilbrecan",
-      "revenue": 34806.79,
-      "change": 0.21252876145886132,
-      "waste_pct": 0.04789525262168674,
-      "labour_pct": 0.24879915671626138
+      "code": "CL-03",
+      "name": "Corravale",
+      "revenue": 36927.47,
+      "change": 0.08917674069328665,
+      "waste_pct": 0.06057062669064521,
+      "labour_pct": 0.2662570709555786
     },
     {
       "rank": 4,
-      "code": "CL-03",
-      "name": "Corravale",
-      "revenue": 33904.02,
-      "change": 0.04306325197789331,
-      "waste_pct": 0.05877267651446644,
-      "labour_pct": 0.2832554959559368
+      "code": "CL-10",
+      "name": "Lisnaferry",
+      "revenue": 34181.13,
+      "change": 0.07258337820587638,
+      "waste_pct": 0.0638937331796813,
+      "labour_pct": 0.22600774169841667
     },
     {
       "rank": 5,
-      "code": "CL-10",
-      "name": "Lisnaferry",
-      "revenue": 31632.24,
-      "change": 0.13080115681739382,
-      "waste_pct": 0.06707586942941757,
-      "labour_pct": 0.240773337582163
+      "code": "CL-09",
+      "name": "Kilbrecan",
+      "revenue": 33299.53,
+      "change": -0.043303619782232204,
+      "waste_pct": 0.046418372871929424,
+      "labour_pct": 0.263922643953233
     },
     {
       "rank": 6,
-      "code": "CL-08",
-      "name": "Hollinmoor",
-      "revenue": 27200.260000000002,
-      "change": 0.04712720318077262,
-      "waste_pct": 0.05753033243064588,
-      "labour_pct": 0.2852031561463015
+      "code": "CL-04",
+      "name": "Dunmarren",
+      "revenue": 30028.309999999998,
+      "change": 0.1206006578441609,
+      "waste_pct": 0.05339461328326503,
+      "labour_pct": 0.2656026929254427
     },
     {
       "rank": 7,
-      "code": "CL-04",
-      "name": "Dunmarren",
-      "revenue": 26796.62,
-      "change": 0.009170677182446742,
-      "waste_pct": 0.04745150694378619,
-      "labour_pct": 0.2857636522815191
+      "code": "CL-08",
+      "name": "Hollinmoor",
+      "revenue": 28312.97,
+      "change": 0.04090806484938008,
+      "waste_pct": 0.06173071917216738,
+      "labour_pct": 0.27954326232818383
     },
     {
       "rank": 8,
-      "code": "CL-05",
-      "name": "Elmshaw",
-      "revenue": 25318.34,
-      "change": 0.01848355073402399,
-      "waste_pct": 0.06611057438994816,
-      "labour_pct": 0.2946125219899883
+      "code": "CL-06",
+      "name": "Fernhollow",
+      "revenue": 25436.23,
+      "change": 0.05232101375377253,
+      "waste_pct": 0.050759487549845245,
+      "labour_pct": 0.26078550162504427
     },
     {
       "rank": 9,
-      "code": "CL-06",
-      "name": "Fernhollow",
-      "revenue": 24171.55,
-      "change": 0.043316662343172524,
-      "waste_pct": 0.04722866344938574,
-      "labour_pct": 0.27776042496240416
+      "code": "CL-05",
+      "name": "Elmshaw",
+      "revenue": 24152.14,
+      "change": -0.046061471644665515,
+      "waste_pct": 0.07023973859045203,
+      "labour_pct": 0.31786417269856837
     },
     {
       "rank": 10,
       "code": "CL-11",
       "name": "Mosswick",
-      "revenue": 23398.39,
-      "change": 0.050376657767778096,
-      "waste_pct": 0.05843820878274103,
-      "labour_pct": 0.29587505807023473
+      "revenue": 21690.42,
+      "change": -0.07299519325902343,
+      "waste_pct": 0.05146419479198651,
+      "labour_pct": 0.314558224322074
     },
     {
       "rank": 11,
       "code": "CL-07",
       "name": "Glenvarra",
-      "revenue": 18566.760000000002,
-      "change": 0.059389212885379544,
-      "waste_pct": 0.04093390553871542,
-      "labour_pct": 0.27170599501474674
+      "revenue": 17944.92,
+      "change": -0.033492111709312974,
+      "waste_pct": 0.035679178285553795,
+      "labour_pct": 0.29666334539245653
     },
     {
       "rank": 12,
       "code": "CL-12",
       "name": "Rowanmere",
-      "revenue": 16701.31,
-      "change": 0.1256421385792681,
-      "waste_pct": 0.03313273030678432,
-      "labour_pct": 0.289534174265372
+      "revenue": 16756.47,
+      "change": 0.0033027349351637597,
+      "waste_pct": 0.044163239632213705,
+      "labour_pct": 0.28571053449801775
     }
   ],
   "above_threshold": [
@@ -1165,7 +1165,9 @@
       "style": "bad",
       "format": "pct1",
       "branches": [
+        "CL-03",
         "CL-05",
+        "CL-08",
         "CL-10"
       ]
     },
@@ -1181,17 +1183,17 @@
   ],
   "outputs": [
     {
-      "file": "Cedarline_Weekly_Report_2026-W48.xlsx",
-      "bytes": 132070,
-      "sha256": "7b2761527e3f62624be3dd4eb3a2c43597a527f6e5c53aa69e0a301205dfe004"
+      "file": "Cedarline_Weekly_Report_2026-W49.xlsx",
+      "bytes": 132041,
+      "sha256": "4518f80d1349e6f2d737bae720b200f1cd1553fa23f3d615ddd5054e02691eb3"
     },
     {
-      "file": "Cedarline_Weekly_Report_2026-W48.eml",
-      "bytes": 187195,
-      "sha256": "84ba00b02662632f785f202f422e5c9b7c3c866057f662a7a1b50b9e28ce3c8b"
+      "file": "Cedarline_Weekly_Report_2026-W49.eml",
+      "bytes": 187216,
+      "sha256": "2a02ba306cd00eab9cf75a87e3a3db6bcd2440ed275a605bd28de88eda0a210c"
     }
   ],
   "ci": {
-    "run_url": "https://github.com/HARISPAARTAN/excel-reporting-automation/actions/runs/46483975898"
+    "run_url": "https://github.com/HARISPAARTAN/excel-reporting-automation/actions/runs/47891314896"
   }
 }
